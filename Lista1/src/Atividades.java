@@ -79,13 +79,11 @@ public class Atividades {
         System.out.println("Digite a altura (m):");
         double altura = entrada.nextDouble();
 
-        // Chamando o método que foi criado lá embaixo, fora do main
         double imc = calcularIMC(peso, altura);
         System.out.println("IMC calculado: " + imc);
         System.out.println("------------------------------------------");
 
         // --- Exercício 8 ---
-        // Esse nextLine vazio serve para limpar a quebra de linha que sobrou do nextDouble da altura
         entrada.nextLine();
 
         System.out.println("Digite o nome completo do cliente:");
@@ -105,7 +103,6 @@ public class Atividades {
         entrada.close();
     }
 
-    // Método criado para o Exercício 7 (tem que ficar fora do main)
     public static double calcularIMC(double peso, double altura) {
         double resultado = peso / (altura * altura);
         return resultado;
